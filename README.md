@@ -1,4 +1,4 @@
-# 🎬 Project 2 — Movie Review Sentiment Analyzer
+# 🎬 Project — Movie Review Sentiment Analyzer
 
 **Stack:** Python · NLTK · Scikit-learn · Streamlit  
 **Algorithm:** Naive Bayes + TF-IDF Vectorizer  
@@ -113,4 +113,3 @@ Despite this simplification, it still achieves ~86% accuracy.
 
 ---
 
-*Project 2 of 3 | TCS NQT Prime AI/ML Portfolio*
